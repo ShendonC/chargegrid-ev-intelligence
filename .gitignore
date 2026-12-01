@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+
+# Secrets, environment & local hardware credentials
+.env
+.env.*
+*.pem
+*.key
+firmware/totem_esp32/config.h
+firmware/**/config.h
+
+# Runtime databases, logs & exports
+*.db
+*.sqlite
+*.sqlite3
+*.log
+chargegrid_sessoes.csv
+
+# IDE, OS & build/delivery artifacts
+.vscode/
+.idea/
+.impeccable/
+.DS_Store
+Thumbs.db
+RELATORIO_SPRINT3_DSA.*
+*.zip
