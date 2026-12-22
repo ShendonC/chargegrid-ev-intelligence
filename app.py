@@ -3174,8 +3174,13 @@ def demo_reset():
     return redirect(url_for("admin_home"))
 
 
-TOKEN_PICO = os.environ.get("CHARGEGRID_PICO_TOKEN", "chargegrid-pico")
-_TOKENS_PICO_VALIDOS = {TOKEN_PICO, "chargegrid-pico", "goodwe-pico-2026"}
+_TOKEN_PICO_ENV = os.environ.get("CHARGEGRID_PICO_TOKEN", "").strip()
+TOKEN_PICO = _TOKEN_PICO_ENV or "chargegrid-pico"
+_TOKENS_PICO_VALIDOS = (
+    {_TOKEN_PICO_ENV}
+    if _TOKEN_PICO_ENV
+    else {"chargegrid-pico", "goodwe-pico-2026"}
+)
 ESCALA_PICO = 15
 
 
